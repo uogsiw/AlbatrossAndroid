@@ -583,6 +583,8 @@ Java_qing_albatross_demo_AlbatrossDemoMainActivity_getDrm(JNIEnv *env, jobject t
  * 同步 4620824 把 core.cpp 换成 entry.c 时丢了这段（退回 jboolean 两参形态）：
  * JNI 会把 JNI_TRUE(0x1) 当对象引用解引用 ⇒ GenericJniMethodEnd SIGSEGV@0
  * （2026-11-25 apk-open 两机 no RUN_TEST list 的根因）。 */
+int AlbatrossGetVersion() { return 1; }
+
 JNIEXPORT jstring JNICALL
 Java_qing_albatross_demo_AlbatrossDemoMainActivity_registerAlbatrossLib(JNIEnv *env, jclass clazz,
                                                                         jclass albatross,
